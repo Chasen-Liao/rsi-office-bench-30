@@ -1,0 +1,9 @@
+{
+  "database_sha256": "d4910db155d7be8070d14cab6e44862d0fa74d71e6588d114c4bacb4225942e4",
+  "gold_files": [
+    "local049_a.csv",
+    "local049_b.csv"
+  ],
+  "condition_cols": [],
+  "ignore_order": true
+}
