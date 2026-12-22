@@ -1,0 +1,16 @@
+{
+  "source": "Spider2-Lite",
+  "source_id": "local054",
+  "database": "chinook",
+  "split": "test",
+  "reference_sql": "missing",
+  "reference_validation": "passed",
+  "noop_validation": "correctly_failed",
+  "scoring": "SQLite execution + upstream Spider2 compare_pandas_table; parity not validated",
+  "database_sha256": "d6c11e2ccda2a36883af57f031f76fbd55e247f3be1710c4c8aaa72ec06a18cb",
+  "category": "sql",
+  "planned_skill_id": "office-sql-analysis-v0",
+  "planned_skill_status": "included",
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+}

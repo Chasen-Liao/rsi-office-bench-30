@@ -1,0 +1,16 @@
+{
+  "source": "Spider2-Lite",
+  "source_id": "local007",
+  "database": "Baseball",
+  "split": "train",
+  "reference_sql": "missing",
+  "reference_validation": "passed",
+  "noop_validation": "correctly_failed",
+  "scoring": "SQLite execution + upstream Spider2 compare_pandas_table; parity not validated",
+  "database_sha256": "4784826541ea40d76dd9c2da2812e189ec351ca79e2738916da5587b465341cd",
+  "category": "sql",
+  "planned_skill_id": "office-sql-analysis-v0",
+  "planned_skill_status": "included",
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+}

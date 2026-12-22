@@ -1,0 +1,25 @@
+[metadata]
+source = "Spider2-Lite"
+source_id = "local025"
+split = "train"
+reference_status = "verified"
+
+rsi_task_id = "spider2-local025"
+rsi_source_id = "local025"
+rsi_split = "train"
+rsi_skill = "office-sql-analysis-v0"
+rsi_category = "sql"
+
+[verifier]
+timeout_sec = 600
+
+[agent]
+network_mode = "allowlist"
+timeout_sec = 1200
+
+[environment]
+build_timeout_sec = 1200
+cpus = 1
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0

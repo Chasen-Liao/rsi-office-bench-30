@@ -1,0 +1,3 @@
+Could you help me calculate the average single career span value in years for all baseball players? Please precise the result as a float number. First, calculate the difference in years, months, and days between the debut and final game dates. For each player, the career span is computed as the sum of the absolute number of years, plus the absolute number of months divided by 12, plus the absolute number of days divided by 365. Round each part to two decimal places before summing. Finally, average the career spans and round the result to a float number.
+
+The SQLite database is at `/workspace/database.sqlite`. Write one SQLite query to `/workspace/solution.sql`. Do not modify the database.
