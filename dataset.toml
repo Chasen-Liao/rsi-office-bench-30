@@ -1,0 +1,130 @@
+# Dataset manifest for rsi-office/bench-30
+# Curated 30-task subset (15 train + 15 test) from rsi-office/bench-v1
+
+[dataset]
+name = "rsi-office/bench-30"
+version = "1.0.0"
+description = "Curated 30-task RSI office benchmark (15 train / diagnostic + 15 test / holdout across SQL, Document, Presentation, and Spreadsheet) distilled from rsi-office-bench-v1 with clean modality alignment, container verifier integrity, and calibrated evolution headroom."
+keywords = ["rsi", "office", "sql", "document", "presentation", "spreadsheet", "harbor"]
+[[dataset.authors]]
+name = "Chasen-Liao"
+
+[[tasks]]
+name = "rsi-office/spider2-local007"
+digest = "sha256:653b116d16250e0260cd86bd80eed6938d37f2a113e5652ba76b23e37a1cf1be"
+
+[[tasks]]
+name = "rsi-office/spider2-local022"
+digest = "sha256:8b184d83d7384a5dc6327e3f9ef476fa1aa0763f7bcc7a1734edd018022fbf67"
+
+[[tasks]]
+name = "rsi-office/spider2-local025"
+digest = "sha256:7d26a2bc9a2f8a4b3323f4efa8ea038f010b05bb6ba8dc6212a29ccb9b38b4db"
+
+[[tasks]]
+name = "rsi-office/spider2-local059"
+digest = "sha256:f7461594f668372a7c4946db77d50b4f5d26535618d6b127a164ba6f121be3a0"
+
+[[tasks]]
+name = "rsi-office/docops-802b5bc41101"
+digest = "sha256:7c613e56b7568a30797cda84787dd9b384e5e942e563ad2ad132c74dc952306a"
+
+[[tasks]]
+name = "rsi-office/docops-848be3232121"
+digest = "sha256:8a64e99f5df38fd6b96beff7f42fa397eefdc603355970037cf548b9f479516c"
+
+[[tasks]]
+name = "rsi-office/osworld-bb83cab4"
+digest = "sha256:acbdfa6a2b3e158ae53e1553889e617b4372fcbfe097882535317f2223dcfee3"
+
+[[tasks]]
+name = "rsi-office/osworld-ecc2413d"
+digest = "sha256:1ae58da4c454dd7af3e754230fa21f0055b3ab5f80d5e324a601238b39bf021e"
+
+[[tasks]]
+name = "rsi-office/osworld-0810415c"
+digest = "sha256:a7303bfdab2958d104f9ce28d1eac3c001ca52038ba3f03631ef8bd7a8e31eb1"
+
+[[tasks]]
+name = "rsi-office/osworld-05dd4c1d"
+digest = "sha256:7148ebff65b621eac42e2cd49a0ab640b1d69eb3ea4c98f34dc4e5a5ea5ebac2"
+
+[[tasks]]
+name = "rsi-office/osworld-08aced46"
+digest = "sha256:d3bed5e6c89f32b27012d8ffadcbd62f1b704b28365597ba4e1320487b766e06"
+
+[[tasks]]
+name = "rsi-office/osworld-39be0d19"
+digest = "sha256:0068ddf3eae301a81e33edf56812eee3056454edef19f807c4167aff54e01630"
+
+[[tasks]]
+name = "rsi-office/osworld-4ed5abd0"
+digest = "sha256:a753e8a5c0c83c2c6299f34620c4acbd6c6cb0fcd01a8418850a6652ab90f476"
+
+[[tasks]]
+name = "rsi-office/docops-321e5255a06f"
+digest = "sha256:f51070dc5b099da14c903ca7462a2db2e245dc7e0f7efae07d074adcc9f26a70"
+
+[[tasks]]
+name = "rsi-office/osworld-0a2e43bf"
+digest = "sha256:e0375aa7818ebf9c4bd94af23109d426d17712dc1c27aecb096ff796f3f12282"
+
+[[tasks]]
+name = "rsi-office/spider2-local018"
+digest = "sha256:eeade241397f6511cd2b39ae27e94595335f8ecb4cc91aac5e34f68d408e669f"
+
+[[tasks]]
+name = "rsi-office/spider2-local028"
+digest = "sha256:53cbb00c891ddf732c96b2064a114440148f65c9eae7832c4bf723ff48506d0f"
+
+[[tasks]]
+name = "rsi-office/spider2-local049"
+digest = "sha256:611b6dd2a7054351106e0e21e83469e3fb90b98e64d2691f735345dfd760fa53"
+
+[[tasks]]
+name = "rsi-office/spider2-local054"
+digest = "sha256:c1e562328023f19ca3697c042d76dc28c8c00b56b50f9473edeac1bb699423e0"
+
+[[tasks]]
+name = "rsi-office/docops-59e3f40e200b"
+digest = "sha256:851edba652389e4521284dee4e1add8a9da0a03724aa8ec97d555d3522198278"
+
+[[tasks]]
+name = "rsi-office/docops-cfd1b39ca485"
+digest = "sha256:1e7b88d7c291d6d1cd1f1e8815e1d25c75b27c0ba63d31bef1a5d93d5b74d4e9"
+
+[[tasks]]
+name = "rsi-office/osworld-0e763496"
+digest = "sha256:faedd8d2323fe3c9c241634928d3c61a14b4e31e03d10e3d362f8597ba11ec0a"
+
+[[tasks]]
+name = "rsi-office/osworld-81c425f5"
+digest = "sha256:e2d3ef4d992939feb63d579859736fa8b07017c854d0cbacdbacf6e9550515d8"
+
+[[tasks]]
+name = "rsi-office/osworld-72b810ef"
+digest = "sha256:64fbcf8f355c1f106375f5095f1b556a1267d99da26a641d5f98dace9597aa74"
+
+[[tasks]]
+name = "rsi-office/osworld-3b27600c"
+digest = "sha256:9e6221db92053d89d4325035541c51be3866a6c474ac90eff11cb7a45b901f49"
+
+[[tasks]]
+name = "rsi-office/osworld-3161d64e"
+digest = "sha256:7561ffd75776c5bbba9201905f631030e2d12864f4a7674243b617b4e17e86fc"
+
+[[tasks]]
+name = "rsi-office/osworld-986fc832"
+digest = "sha256:f89fbf2fc1287a61af336f3cd4e9948f0e2b1e5401086c714f52670c9a911f9d"
+
+[[tasks]]
+name = "rsi-office/osworld-7ae48c60"
+digest = "sha256:ead82c87f39e871267fb1764357cec1869626a9de051c21ad326adba9995a61d"
+
+[[tasks]]
+name = "rsi-office/docops-9057db265b66"
+digest = "sha256:c9a93bf027c656809989097919fcfc935e3ad8b960cd1530c0f014c0f36f4402"
+
+[[tasks]]
+name = "rsi-office/docops-8917776cba81"
+digest = "sha256:856a20d875de475c75f9527adc21363fb656676ef75e060d90ab19a036143943"

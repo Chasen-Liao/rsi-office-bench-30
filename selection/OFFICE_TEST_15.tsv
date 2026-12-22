@@ -1,0 +1,16 @@
+half	task_id	source	category	split	agent_reward	agent_model	path
+office	spider2-local018	Spider2-Lite	sql	test	-	-	tasks/sql/spider2-local018
+office	spider2-local028	Spider2-Lite	sql	test	-	-	tasks/sql/spider2-local028
+office	spider2-local049	Spider2-Lite	sql	test	-	-	tasks/sql/spider2-local049
+office	spider2-local054	Spider2-Lite	sql	test	-	-	tasks/sql/spider2-local054
+office	docops-59e3f40e200b	DocOps	document	test	-	-	tasks/document/docops-59e3f40e200b
+office	docops-cfd1b39ca485	DocOps	document	test	-	-	tasks/document/docops-cfd1b39ca485
+office	osworld-0e763496	OSWorld	document	test	-	-	tasks/document/osworld-0e763496
+office	osworld-81c425f5	OSWorld	document	test	-	-	tasks/document/osworld-81c425f5
+office	osworld-72b810ef	OSWorld	document	test	-	-	tasks/document/osworld-72b810ef
+office	osworld-3b27600c	OSWorld	presentation	test	-	-	tasks/presentation/osworld-3b27600c
+office	osworld-3161d64e	OSWorld	presentation	test	-	-	tasks/presentation/osworld-3161d64e
+office	osworld-986fc832	OSWorld	presentation	test	-	-	tasks/presentation/osworld-986fc832
+office	osworld-7ae48c60	OSWorld	presentation	test	-	-	tasks/presentation/osworld-7ae48c60
+office	docops-9057db265b66	DocOps	spreadsheet	test	0	codex + deepseek-flash (reasoning_effort=xhigh)	tasks/spreadsheet/docops-9057db265b66
+office	docops-8917776cba81	DocOps	spreadsheet	test	-	-	tasks/spreadsheet/docops-8917776cba81

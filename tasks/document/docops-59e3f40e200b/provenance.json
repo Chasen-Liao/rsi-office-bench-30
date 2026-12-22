@@ -1,0 +1,30 @@
+{
+  "source": "DocOps",
+  "source_id": "composite_same_type__wordc_003_find_conflict_and_highlight_evidence_seed",
+  "source_revision": "ccf7a751bc5c8a69c1cdd0400125d53455b33be3",
+  "category": "document",
+  "split": "test",
+  "split_status": "provisional_semantic_review_required",
+  "skill_status": "upstream_skills_removed; project_initial_skill_not_supplied",
+  "reference_solution": "handwritten_solve_sh",
+  "reference_validation": "passed",
+  "noop_validation": "correctly_failed",
+  "runtime_validation": "oracle_run",
+  "removed_dockerfile_lines": [
+    "COPY skills/ /skills/",
+    "COPY skills/ /root/.claude/skills/",
+    "COPY skills/ /root/.codex/skills/",
+    "COPY skills/ /root/.opencode/skill/",
+    "COPY skills/ /root/.goose/skills/",
+    "COPY skills/ /root/.factory/skills/",
+    "COPY skills/ /root/.agents/skills/",
+    "COPY skills/ /root/.gemini/skills/"
+  ],
+  "limitations": [
+    "Upstream base image must be obtained or rebuilt.",
+    "Source tree extraction was incomplete; check all build and verifier dependencies.",
+    "Reference solution missing; must prepare independently."
+  ],
+  "planned_skill_id": "office-document-v0",
+  "planned_skill_status": "included"
+}

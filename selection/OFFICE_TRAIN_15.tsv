@@ -1,0 +1,16 @@
+half	task_id	source	category	split	agent_reward	agent_model	path
+office	spider2-local007	Spider2-Lite	sql	train	0	codex + deepseek-flash (reasoning_effort=xhigh)	tasks/sql/spider2-local007
+office	spider2-local022	Spider2-Lite	sql	train	1	codex + deepseek-flash (reasoning_effort=xhigh)	tasks/sql/spider2-local022
+office	spider2-local025	Spider2-Lite	sql	train	0	codex + deepseek-flash (reasoning_effort=xhigh)	tasks/sql/spider2-local025
+office	spider2-local059	Spider2-Lite	sql	train	0	codex + deepseek-flash (reasoning_effort=xhigh)	tasks/sql/spider2-local059
+office	docops-802b5bc41101	DocOps	document	train	0	codex + deepseek-flash (reasoning_effort=xhigh)	tasks/document/docops-802b5bc41101
+office	docops-848be3232121	DocOps	document	train	0	codex + deepseek-flash (reasoning_effort=xhigh)	tasks/document/docops-848be3232121
+office	osworld-bb83cab4	OSWorld	document	train	0	codex + deepseek-flash (reasoning_effort=xhigh)	tasks/document/osworld-bb83cab4
+office	osworld-ecc2413d	OSWorld	document	train	0	codex + deepseek-flash (reasoning_effort=xhigh)	tasks/document/osworld-ecc2413d
+office	osworld-0810415c	OSWorld	document	train	1	codex + deepseek-flash (reasoning_effort=xhigh)	tasks/document/osworld-0810415c
+office	osworld-05dd4c1d	OSWorld	presentation	train	0	codex + deepseek-flash (reasoning_effort=xhigh)	tasks/presentation/osworld-05dd4c1d
+office	osworld-08aced46	OSWorld	presentation	train	0	codex + deepseek-flash (reasoning_effort=xhigh)	tasks/presentation/osworld-08aced46
+office	osworld-39be0d19	OSWorld	presentation	train	0	codex + deepseek-flash (reasoning_effort=xhigh)	tasks/presentation/osworld-39be0d19
+office	osworld-4ed5abd0	OSWorld	presentation	train	1	codex + deepseek-flash (reasoning_effort=xhigh)	tasks/presentation/osworld-4ed5abd0
+office	docops-321e5255a06f	DocOps	spreadsheet	train	0	codex + deepseek-flash (reasoning_effort=xhigh)	tasks/spreadsheet/docops-321e5255a06f
+office	osworld-0a2e43bf	OSWorld	spreadsheet	train	0	codex + deepseek-flash (reasoning_effort=xhigh)	tasks/spreadsheet/osworld-0a2e43bf

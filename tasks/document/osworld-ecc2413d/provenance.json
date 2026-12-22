@@ -1,0 +1,20 @@
+{
+  "source": "OSWorld",
+  "source_id": "ecc2413d-8a48-416e-a3a2-d30106ca36cb",
+  "source_revision": "98c0c7082d428ab7c713446b7e740b9c502374d9",
+  "split": "train",
+  "source_metrics": "contains_page_break",
+  "input_paths": [
+    "/home/user/Desktop/Sample_Statutory_Declaration.docx"
+  ],
+  "upstream_gui_postconfig_omitted": true,
+  "warnings": [],
+  "reference_solution": "handwritten_solve_sh",
+  "reference_validation": "passed",
+  "noop_validation": "correctly_failed",
+  "runtime_validation": "oracle_run",
+  "category": "document",
+  "planned_skill_id": "office-document-v0",
+  "planned_skill_status": "included",
+  "limitations": []
+}
