@@ -1,0 +1,20 @@
+{
+  "source": "OSWorld",
+  "source_id": "3b27600c-3668-4abd-8f84-7bcdebbccbdb",
+  "source_revision": "98c0c7082d428ab7c713446b7e740b9c502374d9",
+  "split": "test",
+  "source_metrics": "evaluate_presentation_fill_to_rgb_distance",
+  "input_paths": [
+    "/home/user/Desktop/lec17-gui-events.pptx"
+  ],
+  "upstream_gui_postconfig_omitted": true,
+  "warnings": [],
+  "reference_solution": "handwritten_solve_sh",
+  "reference_validation": "passed",
+  "noop_validation": "correctly_failed",
+  "runtime_validation": "oracle_run",
+  "category": "presentation",
+  "planned_skill_id": "office-presentation-v0",
+  "planned_skill_status": "included",
+  "limitations": []
+}

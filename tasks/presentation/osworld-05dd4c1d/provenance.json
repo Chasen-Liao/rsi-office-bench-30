@@ -1,0 +1,22 @@
+{
+  "source": "OSWorld",
+  "source_id": "05dd4c1d-c489-4c85-8389-a7836c4f0567",
+  "source_revision": "98c0c7082d428ab7c713446b7e740b9c502374d9",
+  "split": "train",
+  "source_metrics": [
+    "compare_pptx_files",
+    "compare_pptx_files"
+  ],
+  "input_paths": [
+    "/home/user/Desktop/38_1.pptx"
+  ],
+  "upstream_gui_postconfig_omitted": true,
+  "warnings": [],
+  "reference_solution": "ground_truth_artifact_copy",
+  "reference_validation": "passed",
+  "noop_validation": "correctly_failed",
+  "runtime_validation": "oracle_run",
+  "category": "presentation",
+  "planned_skill_id": "office-presentation-v0",
+  "planned_skill_status": "included"
+}
