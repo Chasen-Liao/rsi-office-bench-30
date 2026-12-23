@@ -13,7 +13,7 @@ This report is out of order and needs a constrained executive summary at the fro
 
 ## Single-Step Benchmark Instruction
 
-Reorder the document so it reads `Executive Summary -> Findings -> Next Steps -> Appendix Materials`, then place exactly three short summary lines directly under `Executive Summary` using the prefixes `Permit:`, `Supplier:`, and `Safety:` in that order.
+Reorder the document so it reads `Executive Summary -> Findings -> Next Steps -> Appendix Materials`, then place exactly three short summary paragraphs directly under `Executive Summary` using the prefixes `Permit:`, `Supplier:`, and `Safety:` in that order.
 
 ## Composite Atomic Operations
 
@@ -25,7 +25,7 @@ S2 Reorder, C3 Generation
 
 ## Atomic Scope
 
-Only the section reorder and one-paragraph executive summary generation are explicitly requested.
+Only the section reorder and three-paragraph executive summary generation (`Permit:`, `Supplier:`, `Safety:`) are explicitly requested.
 
 ## Output Requirements
 
@@ -36,4 +36,4 @@ Only the section reorder and one-paragraph executive summary generation are expl
 
 ## Expected Output Type
 
-A revised .docx document with the requested section order and one grounded summary paragraph.
+A revised .docx document with the requested section order and three grounded summary paragraphs under `Executive Summary`.

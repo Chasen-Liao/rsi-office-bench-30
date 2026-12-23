@@ -1,12 +1,15 @@
 schema_version = "1.1"
 
 [task]
-name = "documentbenchmark/final130__atomic__word_004_transcript_style_consistency_seed"
+name = "rsi-office/docops-802b5bc41101"
+upstream_name = "documentbenchmark/final130__atomic__word_004_transcript_style_consistency_seed"
 description = "word_004 - F1 Style consistency task exported from DocumentBenchmark source seeds."
 authors = []
 keywords = ["word", "f1-style-consistency", "document-processing", "single-step", "source-doc-export"]
 
 [metadata]
+source = "DocOps"
+split = "train"
 difficulty_level = "L1-atomic"
 benchmark_split = "atomic"
 difficulty = "Medium"

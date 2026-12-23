@@ -1,3 +1,6 @@
+[task]
+name = "rsi-office/osworld-ecc2413d"
+
 [metadata]
 source = "OSWorld"
 source_id = "ecc2413d-8a48-416e-a3a2-d30106ca36cb"

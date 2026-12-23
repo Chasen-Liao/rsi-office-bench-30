@@ -1,12 +1,15 @@
 schema_version = "1.1"
 
 [task]
-name = "documentbenchmark/final130__single_doc_workflow__excelwf_002_audit_tracker_publication_seed"
+name = "rsi-office/docops-9057db265b66"
+upstream_name = "documentbenchmark/final130__single_doc_workflow__excelwf_002_audit_tracker_publication_seed"
 description = "excelwf_002_audit_tracker_publication_seed - single-document workflow task for DocumentBenchmark."
 authors = []
 keywords = ["excel", "single-document", "workflow", "workbook"]
 
 [metadata]
+source = "DocOps"
+split = "test"
 difficulty_level = "L3-single-document-workflow"
 benchmark_split = "single_doc_workflow"
 difficulty = "Hard"

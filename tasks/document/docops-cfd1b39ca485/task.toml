@@ -1,12 +1,15 @@
 schema_version = "1.1"
 
 [task]
-name = "documentbenchmark/final130__composite_same_type__wordc_006_rewrite_letter_and_match_body_style_seed"
+name = "rsi-office/docops-cfd1b39ca485"
+upstream_name = "documentbenchmark/final130__composite_same_type__wordc_006_rewrite_letter_and_match_body_style_seed"
 description = "wordc_006 - composite same-type task for DocumentBenchmark batch v1."
 authors = []
 keywords = ["word", "c2-editing", "f1-style-consistency", "document-processing", "composite", "same-doc-type"]
 
 [metadata]
+source = "DocOps"
+split = "test"
 difficulty_level = "L2-composite"
 benchmark_split = "composite_same_type"
 difficulty = "Medium"

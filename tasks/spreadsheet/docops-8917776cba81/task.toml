@@ -1,12 +1,15 @@
 schema_version = "1.1"
 
 [task]
-name = "documentbenchmark/final130__composite_same_type__excelc_009_insert_owner_column_from_lookup_seed"
+name = "rsi-office/docops-8917776cba81"
+upstream_name = "documentbenchmark/final130__composite_same_type__excelc_009_insert_owner_column_from_lookup_seed"
 description = "excelc_009 - composite same-type task for DocumentBenchmark batch v1."
 authors = []
 keywords = ["excel", "c1-extraction", "s4-table-sheet-ops", "document-processing", "composite", "same-doc-type"]
 
 [metadata]
+source = "DocOps"
+split = "test"
 difficulty_level = "L2-composite"
 benchmark_split = "composite_same_type"
 difficulty = "Medium-Hard"

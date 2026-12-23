@@ -12,17 +12,16 @@ Publish an audit tracker workbook.
 
 ## Instructions
 
-Repair the workbook layout, convert the tracker into a formal table named AuditTable, add status dropdowns on the live tracker rows, and hide the archive content so the workbook reads like a finished audit packet.
+Order the sheets as `Audit Tracker`, `Exception Watch`, `Archive` (keeping `Archive` hidden and unchanged), strip the `Draft: ` prefix from live cells on `Audit Tracker` and `Exception Watch`, freeze header panes at `A2` on `Audit Tracker`, convert `Audit Tracker!A1:C3` into a formal Excel table named `AuditTable`, add status dropdown validation (`Open,Late,Complete`) to `C2:C3`, highlight the `Late` row (`row 3`, `A3:C3`), and add a cell comment containing `"Published tracker"` on `Audit Tracker!A1`.
 
-Please complete the request directly in the input document. Treat the file as a working draft with explicit draft markers. Remove the `Draft:` prefixes, remove obsolete scratch material, repair the requested structure, and otherwise keep the live wording unchanged.
+Please complete the request directly in the input document. Treat the file as a working draft with explicit draft markers. Remove the `Draft: ` prefixes, repair the requested structure, and otherwise keep the live wording unchanged.
 
-Use the visible sheet names and headers to restore the requested workbook structure; do not create extra summary sheets unless the task explicitly asks for one.
-Put the sheets in the requested order and keep archive sheets hidden when they are part of the workbook.
-Highlight rows that need reviewer attention based on their status or exception meaning.
-Make the active review sheets easier to navigate by freezing their header rows.
-Convert the live review range into a formal Excel table with the named table specified in the request.
-Add status dropdown validation only to the live status cells named in the task, not to entire columns.
-Add reviewer-facing cell notes where the workbook asks for release comments.
+- Put the sheets in the order `Audit Tracker`, `Exception Watch`, `Archive`, keeping `Archive` hidden and unchanged.
+- Highlight row 3 (`A3:C3`) on `Audit Tracker` where status is `Late`.
+- Freeze the header row at `A2` on `Audit Tracker`.
+- Convert `Audit Tracker!A1:C3` into a formal Excel table named `AuditTable`.
+- Add status dropdown validation only to the live status cells `C2:C3` on `Audit Tracker`, not to entire columns.
+- Add a reviewer-facing cell comment containing `"Published tracker"` on `Audit Tracker!A1`.
 
 ## Output
 

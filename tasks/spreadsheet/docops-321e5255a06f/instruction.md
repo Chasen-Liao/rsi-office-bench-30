@@ -4,7 +4,7 @@ This task is part of the DocumentBenchmark cross-document document-ops V7 realwo
 
 ## Goal
 
-Populate only the blank rows of the `Decision Register` sheet with motion ID.
+Rebuild the `Current Decisions` and `Current Exceptions` sheets from their template sheets and populate them from the meeting packet materials.
 
 ## Primary Input
 
@@ -18,7 +18,7 @@ Populate only the blank rows of the `Decision Register` sheet with motion ID.
 
 ## Required Edit
 
-Populate only the blank rows of the `Decision Register` sheet with motion ID, agenda item, normalized owner, due date, and packet-support section from the meeting materials. Then move `Decision Register` directly after `Cover` without altering formulas, styles, or other sheets.
+Rebuild `Current Decisions` (from `Decision Template`, for Primary items `BD-01`..`BD-03`) and `Current Exceptions` (from `Exception Template`, for Secondary items `EX-01`..`EX-03`) using `board_packet_extract.pdf`, `decision_note.docx`, and `owner_map.xlsx`. Keep the workbook sheet order (`Cover`, `Decision Template`, `Current Decisions`, `Exception Template`, `Current Exceptions`, `Dashboard`, `Lookup` with `Lookup` hidden), convert the populated `A1:H4` ranges into formal Excel tables named `primary_live_table` and `secondary_live_table`, preserve template header styles, freeze panes at `A2`, keep `H2:H4` escalation formulas (`=IF(F2="Late","Yes","No")`), data validations (`F2:F4`), conditional formatting (`A2:H4`), and `H2` comments (`"Escalate to program lead when status is Late."`), and highlight row 2 on `Current Exceptions`.
 
 ## Output
 
@@ -27,5 +27,5 @@ Populate only the blank rows of the `Decision Register` sheet with motion ID, ag
 
 ## Notes
 
-- Keep the template sheets unchanged
+- Keep the template sheets (`Decision Template` and `Exception Template`) and `Dashboard` formulas unchanged
 - Do not replace formulas with hardcoded text

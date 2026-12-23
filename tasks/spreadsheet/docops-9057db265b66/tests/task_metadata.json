@@ -17,7 +17,7 @@
   "source_type": "Single-document workflow V1",
   "verifier_mode": "semantic-strict",
   "user_task_description": "Publish an audit tracker workbook.",
-  "single_step_benchmark_instruction": "Repair the workbook layout, convert the tracker into a formal table named AuditTable, add status dropdowns on the live tracker rows, and hide the archive content so the workbook reads like a finished audit packet.",
+  "single_step_benchmark_instruction": "Order the sheets as `Audit Tracker`, `Exception Watch`, `Archive` (keeping `Archive` hidden and unchanged), strip the `Draft: ` prefix from live cells on `Audit Tracker` and `Exception Watch`, freeze header panes at `A2` on `Audit Tracker`, convert `Audit Tracker!A1:C3` into a formal Excel table named `AuditTable`, add status dropdown validation (`Open,Late,Complete`) to `C2:C3`, highlight the `Late` row (`row 3`, `A3:C3`), and add a cell comment containing `\"Published tracker\"` on `Audit Tracker!A1`.",
   "atomic_scope": "Only the bounded document-wide edits and structural changes explicitly requested.",
   "expected_output_type": "A revised .xlsx workbook that completes the requested single-document workflow.",
   "notes": {

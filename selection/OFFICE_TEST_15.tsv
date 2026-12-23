@@ -12,5 +12,5 @@ office	osworld-3b27600c	OSWorld	presentation	test	-	-	tasks/presentation/osworld
 office	osworld-3161d64e	OSWorld	presentation	test	-	-	tasks/presentation/osworld-3161d64e
 office	osworld-986fc832	OSWorld	presentation	test	-	-	tasks/presentation/osworld-986fc832
 office	osworld-7ae48c60	OSWorld	presentation	test	-	-	tasks/presentation/osworld-7ae48c60
-office	docops-9057db265b66	DocOps	spreadsheet	test	0	codex + deepseek-flash (reasoning_effort=xhigh)	tasks/spreadsheet/docops-9057db265b66
+office	docops-9057db265b66	DocOps	spreadsheet	test	-	-	tasks/spreadsheet/docops-9057db265b66
 office	docops-8917776cba81	DocOps	spreadsheet	test	-	-	tasks/spreadsheet/docops-8917776cba81

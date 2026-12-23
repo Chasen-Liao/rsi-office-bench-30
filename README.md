@@ -22,7 +22,7 @@
 4. **剔除容器缺包与连坐归零公式陷阱**：
    排除了容器未预装 `pypdf` 且 23 个表单字段任一微瑕即整题归零的 `tac-96abc12146df`，以及 `PyPDF2` 重写流式文本导致空白符恒定扣分的 `tac-90c83d413678`。
 5. **在每个子域维持“锚点题（Anchor）+ 可演化题（Headroom）”配比**：
-   每个领域的 `train` 与 `test` 均包含 `1` 道基线稳定的锚点题（用于监控反退化与 `score_strict` 门禁）和 `1~4` 道具有明确结构化契约缺口、可通过通用领域规则修复的增益题。
+   `SQL`、`Document` 与 `Presentation` 的 `train` 与 `test` 均包含 `1` 道基线稳定的锚点题（用于监控反退化与 `score_strict` 门禁）和 `3~4` 道可演化增益题；`Spreadsheet`（2 `train` + 2 `test`）在诊断集配置 `2` 道高难工作流题并在保留集配置 `1` 道锚点题 + `1` 道工作流增益题。
 
 ---
 
@@ -88,14 +88,14 @@
 | `train` | `osworld-4ed5abd0` | `OSWorld` | `tasks/presentation/osworld-4ed5abd0` | 第 2、3、5 页标题字体设为黑色并加下划线，诊断集反退化锚点（`v0`: 100/100/100） |
 | `test` | `osworld-3b27600c` | `OSWorld` | `tasks/presentation/osworld-3b27600c` | 全套幻灯片背景统一设为蓝色（`v0`: 68.66 $\to$ `v1`: 90.30） |
 | `test` | `osworld-3161d64e` | `OSWorld` | `tasks/presentation/osworld-3161d64e` | 第 14 页首个文本框字号设为 `60pt`、第二个设为 `28pt`（直接验证诊断集几何位置消歧规则迁移） |
-| `test` | `osworld-986fc832` | `OSWorld` | `tasks/presentation/osworld-986fc832` | 为全部正文文本添加下划线，但严格排除每页标题与表格文本（验证作用范围边界控制迁移） |
+| `test` | `osworld-986fc832` | `OSWorld` | `tasks/presentation/osworld-986fc832` | 为全部正文文本添加下划线（排除标题与表格）并将全页文本颜色设为 LibreOffice 调色板 `"Dark Red 2"`（验证作用范围边界控制迁移） |
 | `test` | `osworld-7ae48c60` | `OSWorld` | `tasks/presentation/osworld-7ae48c60` | 修改第 3、4、6 页图片高度，保留集反退化锚点（`v0`: 100/100/100） |
 
 ### 4. Spreadsheet (`office-spreadsheet-v0`, 2 Train + 2 Test)
 
 | Split | Task ID | Source | Path | 考察点与入选依据 |
 | --- | --- | --- | --- | --- |
-| `train` | `docops-321e5255a06f` | `DocOps` | `tasks/spreadsheet/docops-321e5255a06f` | 依据会议纪要与 `owner_map.xlsx` 补全工作簿空白行、调整工作表顺序并保留公式、数据验证与条件格式（修复缺失的 `office-spreadsheet-v0` 标签，上游基线 `0.0`） |
+| `train` | `docops-321e5255a06f` | `DocOps` | `tasks/spreadsheet/docops-321e5255a06f` | 依据会议材料与 `owner_map.xlsx` 从模板重建 `Current Decisions` 与 `Current Exceptions` 双表并保留公式、数据验证、条件格式与批注（修复缺失的 `office-spreadsheet-v0` 标签与题面契约，上游基线 `0.0`） |
 | `train` | `osworld-0a2e43bf` | `OSWorld` | `tasks/spreadsheet/osworld-0a2e43bf` | 计算月度总销售额 `"Total"` 行并生成折线图（上游基线 `0.0`） |
 | `test` | `docops-9057db265b66` | `DocOps` | `tasks/spreadsheet/docops-9057db265b66` | 修复审计追踪表版式、构建 `AuditTable` 正式表格、补齐状态下拉验证并隐藏归档表（修复缺失的 `office-spreadsheet-v0` 标签，消除原保留集满分天花板，上游基线 `0.0`） |
 | `test` | `docops-8917776cba81` | `DocOps` | `tasks/spreadsheet/docops-8917776cba81` | 从查找表映射并插入 `Owner` 列，保留集反退化锚点（`v0`: 100/100/100） |

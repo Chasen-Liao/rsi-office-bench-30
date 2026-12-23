@@ -1,12 +1,15 @@
 schema_version = "1.1"
 
 [task]
-name = "documentbenchmark/final130__cross_doc_docops__excelxr_001_board_action_register_from_minutes_packet_and_aliases_seed"
+name = "rsi-office/docops-321e5255a06f"
+upstream_name = "documentbenchmark/final130__cross_doc_docops__excelxr_001_board_action_register_from_minutes_packet_and_aliases_seed"
 description = "excelxr_001 - cross-document skill-gap v6 workflow-locked task for DocumentBenchmark."
 authors = []
 keywords = ["excel", "cross-document", "document-processing", "c1-extraction", "c4-computation", "f2-highlighting", "s1-insert/delete", "s4-table/sheet-ops"]
 
 [metadata]
+source = "DocOps"
+split = "train"
 difficulty_level = "L4-cross-document"
 benchmark_split = "cross_doc_docops"
 difficulty = "Very Hard"

@@ -1,12 +1,15 @@
 schema_version = "1.1"
 
 [task]
-name = "documentbenchmark/final130__composite_same_type__wordc_002_reorder_sections_then_generate_summary_seed"
+name = "rsi-office/docops-848be3232121"
+upstream_name = "documentbenchmark/final130__composite_same_type__wordc_002_reorder_sections_then_generate_summary_seed"
 description = "wordc_002 - composite same-type task for DocumentBenchmark batch v1."
 authors = []
 keywords = ["word", "s2-reorder", "c3-generation", "document-processing", "composite", "same-doc-type"]
 
 [metadata]
+source = "DocOps"
+split = "train"
 difficulty_level = "L2-composite"
 benchmark_split = "composite_same_type"
 difficulty = "Medium-Hard"

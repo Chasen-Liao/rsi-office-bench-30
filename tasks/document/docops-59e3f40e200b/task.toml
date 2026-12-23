@@ -1,12 +1,15 @@
 schema_version = "1.1"
 
 [task]
-name = "documentbenchmark/final130__composite_same_type__wordc_003_find_conflict_and_highlight_evidence_seed"
+name = "rsi-office/docops-59e3f40e200b"
+upstream_name = "documentbenchmark/final130__composite_same_type__wordc_003_find_conflict_and_highlight_evidence_seed"
 description = "wordc_003 - composite same-type task for DocumentBenchmark batch v1."
 authors = []
 keywords = ["word", "c5-reasoning", "f2-highlighting", "document-processing", "composite", "same-doc-type"]
 
 [metadata]
+source = "DocOps"
+split = "test"
 difficulty_level = "L2-composite"
 benchmark_split = "composite_same_type"
 difficulty = "Medium-Hard"

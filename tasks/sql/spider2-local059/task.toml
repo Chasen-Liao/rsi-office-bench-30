@@ -1,3 +1,6 @@
+[task]
+name = "rsi-office/spider2-local059"
+
 [metadata]
 source = "Spider2-Lite"
 source_id = "local059"

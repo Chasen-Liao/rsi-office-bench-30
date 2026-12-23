@@ -1,7 +1,10 @@
+[task]
+name = "rsi-office/osworld-0810415c"
+
 [metadata]
 source = "OSWorld"
 source_id = "0810415c-bde4-4443-9047-d5f70165a697"
-split = "test"
+split = "train"
 reference_status = "verified"
 
 rsi_task_id = "osworld-0810415c"
